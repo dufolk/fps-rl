@@ -2,8 +2,12 @@
 from __future__ import annotations
 
 import math
+from typing import TYPE_CHECKING
 
 import numpy as np
+
+if TYPE_CHECKING:
+    from gymnasium import spaces
 
 from . import config as C
 from .sim import Agent, World, angles_to, wrap180
